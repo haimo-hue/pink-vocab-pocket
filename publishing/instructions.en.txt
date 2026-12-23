@@ -1,0 +1,5 @@
+1. Power on and study offline; no Wi-Fi setup is needed. The English interface presents English-to-Chinese quizzes, without audio pronunciation.
+2. Choose Study. Use Up/Down to pick a Chinese meaning and OK to answer. Each round has up to 20 base words; missed words get one more try at the end.
+3. Open Mistakes for up to 10 due words per session, scheduled at spaced intervals. Book switches the IELTS and high-frequency decks.
+4. Hold OK to return home; hold OK on home to sleep. Press a study key to wake. Ordinary and mistake sessions save separately; reopen the same entry to continue.
+5. After first installation or hard power loss, use the Mac USB helper in the source instructions to set the clock. Battery-powered deep sleep keeps time. Back up existing saves before installing a full firmware image.

@@ -1,0 +1,8 @@
+menu "Pink Vocab Pocket"
+config DC_UI_ENGLISH
+    bool "English interface by default"
+    default n
+    help
+        Use concise English menu and status text. Vocabulary meanings remain
+        Chinese because the course uses English-to-Chinese questions.
+endmenu

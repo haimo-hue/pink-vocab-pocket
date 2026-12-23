@@ -1,0 +1,26 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+.vscode/
+.idea/
+
+# Generated repository-local links; canonical skill sources live in skills/.
+/.agents/skills/passport-develop
+/.agents/skills/passport-setup
+/.agents/skills/passport-build
+/.agents/skills/passport-device-test
+/.agents/skills/passport-debug
+
+# Local authoring and device state
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+backups/
+*.elf
+*.map
+*.log
+publisher-config*.json

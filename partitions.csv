@@ -1,0 +1,9 @@
+# 推荐分区(可选)。官方默认 nvs 0x6000(24KB)对两本合计约 1.2 万词以内
+# 够用(账见 README-代码说明.md);词库再大、或想给以后留余量,用这份:
+# nvs 扩到 64KB,factory 相应缩小,8MB 总量不变。
+# ★ 换分区表 = 整片重刷,NVS 里的学习进度会清零。最好在第一次刷单词机
+#   固件时就定下来,别学了两个月再换。刷任何固件前先备份原厂固件。
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x10000,
+phy_init, data, phy,     0x19000,  0x1000,
+factory,  app,  factory, 0x20000,  0x7e0000,

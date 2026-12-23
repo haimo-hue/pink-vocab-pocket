@@ -1,0 +1,13 @@
+{
+  "app_name": "pink-vocab-pocket",
+  "title_zh": "粉色单词口袋",
+  "title_en": "Pink Vocab Pocket",
+  "description_zh": "把 AI Passport 变成粉色的离线单词小口袋。内置雅思5040词和高频3200词，看英文选中文，每组最多20个基础词，新词难易混合、复习穿插。答错的词自动收进独立错题集，本组末尾再练一次；错题集每次最多10个到期词，按记忆间隔逐步巩固。双角色轮播陪你背词，普通学习与错题复习分别记住进度。主页可看日期时间，深睡后继续计时，硬关机后可用Mac经USB重新校时。无需联网，无发音，中文界面。封面为AI插画，非实机截图。",
+  "description_en": "A little pink pocket for English-to-Chinese vocabulary practice. Explore 5,040 IELTS-tagged words and a 3,200-word high-frequency deck in short rounds of up to 20 base words. New words mix relative frequency bands, while due reviews return between them. Miss a word and it joins your mistake notebook, with one extra try at the end and short spaced-review sessions of up to 10 due words. Alternating character artwork keeps you company, and each study mode remembers where you stopped. Fully offline, with no audio pronunciation. Overseas menus are English; answer meanings remain Chinese. Set the clock with the Mac USB helper after hard power loss. Cover is an AI illustration, not a device screenshot.",
+  "device_compatibility": "standard",
+  "source_locale": "zh",
+  "source_url": "https://github.com/haimo-hue/pink-vocab-pocket",
+  "cover": "docs/assets/pink-vocab-pocket-cover.png",
+  "firmware_sha256": "4a1c500449d66e0714efd42d531e2ba93fdef1d978d5b650e20dfc1cd5d73364",
+  "tags": []
+}

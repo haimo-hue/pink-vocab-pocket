@@ -1,0 +1,26 @@
+{
+  "books": [
+    {
+      "name": "雅思",
+      "count": 5040,
+      "blob_bytes": 283734,
+      "offset_bytes": 20160,
+      "total_bytes": 303894,
+      "no_phonetic": 246,
+      "placeholder": false
+    },
+    {
+      "name": "高频分级",
+      "count": 3200,
+      "blob_bytes": 181103,
+      "offset_bytes": 12800,
+      "total_bytes": 193903,
+      "no_phonetic": 0,
+      "placeholder": true
+    }
+  ],
+  "vocab_total_bytes": 497797,
+  "charset_chars": 3089,
+  "han_chars": 2948,
+  "non_ascii_non_han": "·æðŋɑɒɔəɚɜɪʃʊʌʒθ—…←↑→↓○●★☆✓✗、。《》「」『』【】！％（），：；？"
+}

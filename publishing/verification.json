@@ -1,0 +1,19 @@
+{
+  "Build": "PASS: final source built in separate Chinese-default and English-default configurations",
+  "Host tests": "PASS: 8240 real words, mixed queues, wrong-word retries, independent sessions, legacy and extended storage",
+  "Device tests": "Existing selected firmware passed Standard flash/hash, boot, USB clock, learning-state preservation and extended-save readback",
+  "Unverified": [
+    "New mistake UI has not completed exhaustive physical acceptance",
+    "Motion hardware and long overnight tests",
+    "actionlint skipped offline"
+  ],
+  "selectedCommunityFirmwareSha256": "4a1c500449d66e0714efd42d531e2ba93fdef1d978d5b650e20dfc1cd5d73364",
+  "sourceBuildFullSha256": "02e9545a6fde439ff7d1a9ee3877a7e1fdba0353ba2a5c04422c92dcb788cbd0",
+  "note": "Community upload uses the previously device-checked firmware; a clean rebuild may differ in timestamp, paths and embedded build identity. No fresh device flash is part of publishing.",
+  "privateDataIncluded": false,
+  "coverIsIllustration": true,
+  "EnglishBuild": "PASS: separate English-default build with CONFIG_DC_UI_ENGLISH=y",
+  "EnglishLayout": "PASS: actual glyph metrics/kerning for 32 interface samples and all 8240 words, IPA and glosses; page geometry checked",
+  "englishFirmwareSha256": "31e7563a80c6b310ab7388ab423e9c41a0bafc87a371b026d3c09a7a48d0029f",
+  "EnglishDeviceTests": "NOT RUN; no device was flashed for publishing"
+}

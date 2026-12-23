@@ -1,0 +1,8 @@
+{
+  "englishUiSamples": 32,
+  "vocabularyEntries": 8240,
+  "fontMetrics": "actual LVGL glyph advances and kerning",
+  "geometry": "header/mascot, menu rows, quiz word/IPA/options checked",
+  "result": "PASS",
+  "physicalRendering": "not tested"
+}
